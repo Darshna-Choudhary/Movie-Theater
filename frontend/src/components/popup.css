@@ -1,0 +1,54 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    z-index: 999999; /* ✅ SUPER HIGH */
+
+}
+h2{
+    color: black;
+}
+p{
+    color: black;
+}
+.modal {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  animation: scaleIn 0.3s ease;
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.color{
+    background-color: rgb(16, 206, 57);
+}
+
+.inputs{
+    display:flex;
+    flex-direction: column;
+}
+.inputs input{
+    color:black;
+    background-color: white;
+    width:30vw;
+    height:40px;
+    margin:5px;
+    border: 0px;
+    border-radius: 10px;
+    padding:5px
+}
+input:focus {
+  outline: 2px solid #ff3b7d;
+  border-color: #ff3b7d;
+}

@@ -1,0 +1,129 @@
+##################################################
+# 🔐 ENVIRONMENT & SECRETS
+##################################################
+
+.env
+.env.*
+*.env
+
+# Never commit secrets
+backend/flask_api/.env
+
+
+##################################################
+# 🐍 PYTHON
+##################################################
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+backend/venv/
+
+# Python cache folders
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Logs
+*.log
+
+
+##################################################
+# ⚙️ FLASK / FASTAPI
+##################################################
+
+instance/
+*.sqlite3
+*.db
+
+# Uvicorn / Gunicorn runtime files
+*.pid
+
+
+##################################################
+# 🎬 VIDEO UPLOADS (VERY IMPORTANT)
+# Prevent huge repo size
+##################################################
+
+backend/flask_api/uploads/originals/*
+backend/flask_api/uploads/hls/*
+
+# keep folders but ignore contents
+!backend/flask_api/uploads/originals/.gitkeep
+!backend/flask_api/uploads/hls/.gitkeep
+
+
+##################################################
+# 🎥 HLS SEGMENTS
+##################################################
+
+*.ts
+*.m3u8
+
+
+##################################################
+# ⚛️ REACT / FRONTEND
+##################################################
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Vite cache
+frontend/.vite/
+frontend/.cache/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+
+##################################################
+# 🧠 IDE FILES
+##################################################
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+##################################################
+# 🖥️ OS FILES
+##################################################
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+##################################################
+# 📦 BUILD OUTPUTS
+##################################################
+
+dist/
+build/
+out/
+
+
+##################################################
+# 🧪 TEST / TEMP FILES
+##################################################
+
+coverage/
+*.coverage
+htmlcov/
+
+
+##################################################
+# 🔒 SOCKET / TEMP MEDIA
+##################################################
+
+*.tmp
+*.temp
